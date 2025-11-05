@@ -1,0 +1,60 @@
+.flex-container {
+    display:flex;
+    background-color:#cecdcd;
+    justify-content: space-around;
+    padding:20px;
+
+}
+.flex-item {
+    color:rgb(14, 14, 14);
+    padding:14px 20px;
+    text-decoration:none;
+    margin:auto;
+    font-size: 20px;
+    
+}
+.butikk{
+    color:#4463eb;
+    font-size:33px;
+    text-decoration:none;
+    padding:12px;
+    margin-top: auto;
+}
+.flex-continar2 {
+    display:flex;
+    
+    justify-content: space-around;
+
+}
+.item {
+    
+    padding:14px 20px;
+    text-decoration:none;
+    margin:auto;
+    margin-top:50px;
+    
+}
+.text{
+    display:flex;
+    justify-content: center;
+}
+.test{
+    padding:14px 20px;
+    text-decoration:none;
+    margin:auto;
+    margin-top:5px;
+}
+.bestill{
+    display:flex;
+    justify-content: center;
+}
+.timen{
+            background-color:#0648ff; 
+            color:white;
+            padding:10px 20px;
+            border:none;
+            border-radius:3px;
+            cursor:pointer;
+            font-size:16px;
+            margin-top:100px;
+}
